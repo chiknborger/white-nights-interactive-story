@@ -1,0 +1,680 @@
+{
+        "intro":[
+                {"text": "It is one of those nights that only exist when you're young, dear reader. The sky is so light it hardly wants to go dark."},
+                {"text": "You have hardly any acquaintances. But what would you want with acquaintances? You know all of Petersburg."},
+                {"text": "Now the whole city is deserting you. Everyone has left for their summer villas."},
+                {"text": "You walk until you find yourself at the city gates. Out in the fields it feels like a burden falls off your soul."},
+                {"text": "You come back very late. It has struck ten. Your way lies along the canal, where at that hour you never meet a soul."},
+                {"text": "A woman is leaning on the railing, crying."},
+                {"text": "You want to say something to her. You don't know what. Your heart is fluttering like a captured bird."},
+                {"text": "A man in evening dress comes after her, unsteady on his feet. She sees him and hurries away. He goes faster."},
+                {"text": "What do you do?"}
+        ],
+        
+        "intro_choices":[
+                {
+                        "label": "1. Confront the man",
+                        "result": [
+                                {"text": "You step between them. The man looks at the knotted stick in your hand. Then he runs back without a word."},
+                                {"text": "DREAMER: Give me your arm, and he won't dare annoy us any further."}
+                        ],
+                        "traits": {"close": 1},
+                        "next": "night1"
+                },
+                {
+                        "label": "2. Do nothing",
+                        "result": [
+                                {"text": "You look at her from a distance. She gets away herself."}
+                        ],
+                        "traits": {},
+                        "next": "night1"
+                },
+                {
+                        "label": "3. Say \"Finally! I've waited for you!\"",
+                        "result": [
+                                {"text": "She understands and plays along."}
+                        ],
+                        "traits": {"masks": 1},
+                        "next": "night1"
+                }
+        ],
+
+        "night1":[
+                {"text": "You steal a glance at her. On her eyelashes there is still a tear. From her terror or from her earlier grief, you don't know."},
+                {"text": "DREAMER: There, you see; why did you drive me away?"},
+                {"text": "GIRL: But I did not know you. I thought that you too...."},
+                {"text": "DREAMER: Why, do you know me now?"},
+                {"text": "GIRL: A little! Here, for instance, why are you trembling?"},
+                {"text": "What do you say?"}
+        ],
+        "night1_choices":[
+                {       
+                        "label": "1. \"I'm shy around women\"",
+                        "result": [
+                                {"text": "DREAMER: Oh, you are right at the first guess! I'm shy with women. I'm agitated."},
+                                {"text": "She laughs. You keep walking as if you hadn't heard her."}
+                        ],
+                        "traits": {"honest": 1},
+                        "next": "night1_door"
+                },
+                {
+                        "label": "2. \"It's nothing\"",
+                        "result": [
+                                {"text": "DREAMER: It's nothing."},
+                                {"text": "She laughs. You keep walking as if I hadn't heard her."}
+                        ],
+                        "traits": {"masks": 1},
+                        "next": "night1_door"
+                }
+        ],
+
+        "night1_door":[
+                {"text": "GIRL: Do you walk alone often? In the evening, I mean."},
+                {"text": "DREAMER: I am a dreamer. I have so little real life that I look upon such moments as this now as so rare..."},
+                {"text": "GIRL: I'd like us to be friends. Here's my hand. But you mustn't fall in love with me. I beg you."},
+                {"text": "What do you answer?"}
+        ],
+        "night1_door_choices":[
+                {
+                        "label": "1. \"I promise.\"",
+                        "result": [
+                                {"text": "DREAMER: I promise."}
+                        ],
+                        "traits": {"masks": 1},
+                        "next": "night1_end"
+                },
+                {
+                        "label": "2. \"I can't promise that.\"",
+
+                        "result": [
+                                {"text": "DREAMER: I can't promise that."}
+                        ],
+
+                        "traits": {"honest": 1, "close": -1},
+                        "next": "night1_end"
+                },
+                {
+                        "label": "3. Laugh it off",
+                        "result": [
+                                {"text": "You laugh. She laughs too."}
+                        ],
+                        "traits": {"masks": 1},
+                        "next": "night1_end"
+                }
+        ],
+
+        "night1_end":[
+                {"text": "DREAMER: I shall come here tomorrow."},
+                {"text": "GIRL: Perhaps I will come here tomorrow, too, at ten o'clock."},
+                {"text": "She goes inside."},
+                {"text": "You walk about all night. You cannot make up your mind to go home."}
+        ],
+        "night1_end_next": "night2",
+
+        "night2": [
+                {"text": "The next day drags. You are at the canal long before she is. The sky is as light as yesterday. You have gone through last night in your head all day. She comes at ten, as she said."},
+                {"text": "GIRL: Well, what sort of man are you? Come on, make haste. Tell me your whole history.\nDREAMER: I haven't got one.\nGIRL: Then how have you lived if you have no history?"},
+                {"text": "DREAMER: I have lived, as they say, keeping myself to myself, that is, utterly alone. Do you know what it means to be alone?\nGIRL: But how alone? Do you mean you never saw anyone?\nDREAMER: Strictly speaking, with no one."},
+                {"text": "DREAMER: I am a type. A type is an original, it's an absurd person! It's a character. Listen; do you know what is meant by a dreamer?\nGIRL: Indeed I do, I am a dreamer myself."},
+                {"text": "DREAMER: But wait a minute, I don't know your name yet.\nNASTENKA: My name is Nastenka."},
+                {"text": "You tell her what you dream about. Of the lot of the poet, first unrecognized, then crowned with laurels. You tell her about the old man on the canal, and how you greet each other every morning."},
+                {"text": "NASTENKA: I have an old grandmother. I came into her hands when I was quite a little girl, for my father and mother are dead. She was blind, she could not look after me. So she took a pin and pinned my dress to hers."},
+                {"text": "NASTENKA: But the new lodger, as luck would have it, was a young man. Not from around here."},
+                {"text": "What do you do while she talks?"}
+                
+        ],
+                
+        "night2_choices": [
+                {
+                        "label": "1. ...",
+                        "result": [
+                                {"text": "She keeps talking."}        
+                        ],
+                        "traits": {},
+                        "next": "night2_promise"
+                },
+                {
+                        "label": "2. \"And then?\"",
+                        "result": [
+                                {"text": "DREAMER: And then?"},
+                                {"text": "You seem interested and she talks more."}
+                        ],
+                        "traits": {"close": 1},
+                        "next": "night2_promise"
+                        }
+        ],
+        
+        "night2_promise": [
+                {"text": "Then she tells you that he left."},
+                {"text": "NASTENKA: He said he had to go to Moscow for work, for a year, to make a career for himself. And that when he came back, if I still loved him, we would get married."},
+                {"text": "NASTENKA: He is back. I know it. But it is the third day, and there is no sign of him, and no letter."},
+                {"text": "What do you say to her?"}
+        ],
+
+        "night2_promise_choices": [
+                {
+                        "label": "1. \"He is sure to come!\"",
+                        "result": [
+                                {"text": "DREAMER: He is sure to come!"},
+                                {"text": "NASTENKA: Do you think so?"}
+                        ],
+                        "traits": {"close": 1, "masks": 1},
+                        "next": "night2_letter"       
+                },
+                {
+                        "label": "2. \"I don't think he'll come.\"",
+                        "result": [
+                                {"text": "DREAMER: I don't think he'll come"},
+                                {"text": "NASTENKA: Don't say that!"}
+                        ],
+                        "traits": {"close": -1, "honest": 1},
+                        "next": "night2_letter"
+                } 
+        ],
+        
+        "night2_letter": [
+                {"text": "She takes a letter out of her coat and asks you to deliver it."},
+                {"text": "What do you do with the letter?"}
+        ],
+        
+        "night2_letter_choices": [
+                {
+                        "label": "1. Deliver it",
+                        "result": [
+                                {"text": "You deliver the letter."}
+                        ],
+                        "traits": {"close": 1},
+                        "next": "night3"
+                },
+                {
+                        "label": "2. Keep it",
+                        "result": [
+                                {"text": "You put the letter in your coat pocket."}
+                        ],
+                        "traits": {"masks": -1, "kept_letter": 1},
+                        "next": "night3"
+                }
+        ],
+
+        "night3": [
+                {"text": "It is the third night. She is there an hour before me. She is beaming. She is expecting an answer, and the answer is him."},
+                {"text": "NASTENKA: Do you know why I am so glad to look at you? Why I like you so much today?"},
+                {"text": "DREAMER: Well?"},
+                {"text": "NASTENKA: I like you because you have not fallen in love with me. You know that some men in your place would have been pestering and worrying me, would have been sighing and miserable, while you are so nice!"},
+                {"text": "NASTENKA: Goodness, what a friend you are! God sent you to me. When I am married we will be great friends, more than brother and sister. I shall care almost as I do for him...."},
+                {"text": "You feel horribly sad at that moment, yet something like laughter is stirring in your soul."},
+                {"text": "What do you say?"}
+        ],
+        
+        "night3_choices": [
+                {
+                        "label": "1. \"I'm glad to be your friend\"",
+                        "result": [
+                                {"text": "DREAMER: I'm glad to be your friend."},
+                                {"text": "She thanks you."}
+                        ],
+                        "traits": {"masks": 1},
+                        "next": "night3_bell"
+                },
+                {
+                        "label": "2. Tell her about your day",
+                        "result": [
+                                {"text": "DREAMER: I woke up an hour before our appointed meeting, and yet I had not been asleep. I felt as though one minute must go on for all eternity, as though all life had come to a standstill for me."},
+                                {"text": "NASTENKA: Oh my goodness, what does all that mean? I don't understand a word."},
+                                {"text": "You try to explain it to her. She cuts you off. In one instant she has guessed."},
+                                {"text": "NASTENKA: Leave off. Hush!"},
+                                {"text": "Suddenly she is talkative and mischievous. She takes your arm. Every confused word you say makes her laugh."},
+                                {"text": "NASTENKA: Do you know, I feel a little vexed that you are not in love with me?"}
+                        ],
+                        "traits": {"honest": 1, "close": 1},
+                        "next": "night3_bell"
+                },
+                {
+                        "label": "3. ...",
+                        "result": [
+                                {"text": "You don't say anything."}
+                        ],
+                        "traits": {},
+                        "next": "night3_bell"
+                }
+
+        ],
+        "night3_bell": [
+                {"text": "DREAMER: Listen! That's eleven, I believe."},
+                {"text": "She stops laughing. She begins to count."},
+                {"text": "NASTENKA: Yes, it's eleven."},
+                {"text": "Her voice is timid and uncertain. You regret it at once."},
+                {"text": "What do you say to her?"}
+        ],
+        
+        "night3_bell_choices": [
+                {
+                        "label": "1. \"He can scarcely have received the letter. Anything may happen.\"",
+                        "result": [
+                                {"text": "DREAMER: He can scarcely have received the letter. Anything may happen."},
+                                {"text": "NASTENKA: Yes, yes! I did not think of that."}
+                        ],
+                        "traits": {"masks": 1},
+                        "next": "night3_parting"
+                },
+                {
+                        "label": "2. \"Maybe he isn't coming.\"",
+                        "result": [
+                                {"text": "DREAMER: Maybe he isn't coming."},
+                                {"text": "She goes quiet."}
+                        ],
+                        "traits": {"honest": 1, "close": -1},
+                        "next": "night3_parting"
+                },
+                {
+                        "label": "3. ...",
+                        "result": [
+                                {"text": "She looks at the ground. After a while, she tries to smile."}
+                        ],
+                        "traits": {},
+                        "next": "night3_parting"
+                }
+        ],
+
+        
+        "night3_parting": [
+                {"text": "NASTENKA: I was thinking about you. You are so kind that I should be a stone if I did not feel it. Why isn't he like you? He is not as good as you, though I love him more than you."},
+                {"text": "NASTENKA: What you told me about your dreamer is quite untrue now. It's not true of you. You are recovering. You are quite a different man from what you described."},
+                {"text": "It is late. When you say goodbye, she gives you her hand and looks at you candidly."},
+                {"text": "NASTENKA: We shall always be together, shan't we?"},
+                {"text": "What do you answer?"}
+        ],
+        
+        "night3_parting_choices": [
+                {
+                        "label": "1. \"I love you. I can't just be your friend.\"",
+                        "result": [
+                                {"text": "DREAMER: I love you. I can't just be your friend."}
+                        ],
+                        "traits": {"honest": 1},
+                        "next": "early_ending"
+                },
+                {
+                        "label": "2. \"Yes, always.\"",
+                        "result": [
+                                {"text": "DREAMER: Yes, always."},
+                                {"text": "If only she knew how lonely you are now."}
+                        ],
+                        "traits": {"masks": 1},
+                        "next": "night4"
+                },
+                {
+                        "label": "3. ...",
+                        "result": [
+                                {"text": "If only she knew how lonely you are now."}
+                        ],
+                        "traits": {},
+                        "next": "night4"
+                }
+        ],
+
+        "early_ending": [
+                {"text": "EARLY ENDING"},
+                {"text": "She lets go of your hand."},
+                {"text": "NASTENKA: Then I can't pretend either."},
+                {"text": "She walks away along the canal. You don't follow her."},
+                {"text": "It is still a white night. Only now it is yours alone."}
+        ],
+
+        "night4": [
+                {"text": "All day you have known how tonight will end. In your head, it ends with her hand in yours."},
+                {"text": "You arrive at nine. She is already there, standing as she did the first time. She doesn't hear you coming."},
+                {"text": "DREAMER: Nastenka!"},
+                {"text": "NASTENKA: Well? Make haste! Where is the letter? Have you brought the letter?"},
+                {"text": "DREAMER: No, there is no letter. Hasn't he been to you yet?"},
+                {"text": "She turns fearfully pale. You have shattered her last hope."},
+                {"text": "NASTENKA: Well, God be with him. God be with him if he leaves me like that."},
+                {"text": "She turns away, leans against the railing, and bursts into tears."},
+                {"text": "What do you do?"}
+        ],
+        
+        "night4_choices": [
+                {
+                        "label": "1. Sit down next to her",
+                        "result": [
+                                {"text": "You sit down next to her on the bench."}
+                        ],
+                        "traits": {"close": 1},
+                        "next": "night4_cry"
+                },
+                {
+                        "label": "2. Let her cry in peace",
+                        "result": [
+                                {"text": "You say nothing. She cries until there are no more tears left."}
+                        ],
+                        "traits": {},
+                        "next": "night4_cry"
+                }
+        ],
+
+        "night4_cry": [
+                {"text": "NASTENKA: Don't try and comfort me. Don't tell me that he will come."},
+                {"text": "NASTENKA: He might at least have written that he does not want me, that he rejects me — but not a word for three days!"},
+                {"text": "She is crying again. You can't stand it."},
+                {"text": "NASTENKA: You wouldn't have done this, would you? You wouldn't have left a someone like that. You would have taken care of them."},
+                {"text": "What do you say?"}
+        ],
+
+        "night4_cry_choices": [
+                {
+                        "label": "1. \"I love you, Nastenka. There it is!\"",
+                        "result": [
+                                {"text": "DREAMER: I love you, Nastenka. There it is!"},
+                                {"text": "NASTENKA: I knew you loved me long ago. I only thought you simply liked me very much."}
+                        ],
+                        "traits": {"honest": 1, "close": 1},
+                        "next": "night4_hand"
+                },
+                {
+                        "label": "2. \"I would love you so that you'd never feel my love as a burden.\"",
+                        "result": [
+                                {"text": "DREAMER: I would love you so that you'd never feel my love as a burden."},
+                                {"text": "NASTENKA: Stay, listen to me. Can you wait?"}
+                        ],
+                        "traits": {"masks": 1},
+                        "next": "night4_hand"
+                },
+                {
+                        "label": "3. \"I'll go away. I'm only tormenting you.\"",
+                        "result": [
+                                {"text": "DREAMER: I'll go away. I'm only tormenting you."},
+                                {"text": "NASTENKA: Stay, listen to me. Can you wait?"}
+                        ],
+                        "traits": {"masks": 1},
+                        "next": "night4_hand"
+                }
+        ],
+
+        "night4_hand": [
+                {"text": "NASTENKA: I love him, but I'll get over it. And I love you, because you are better than he is, because you are nobler than he is."},
+                {"text": "NASTENKA: Will you take my hand?"},
+                {"text": "What do you do?"}
+        ],
+
+        "night4_hand_choices": [
+                {
+                        "label": "1. Take her hand",
+                        "result": [
+                                {"text": "You take her hand."},
+                                {"text": "It's warm. For a moment, you are two dreamers."}
+                        ],
+                        "traits": {"close": 1, "masks": 1},
+                        "next": "night4_future"
+                },
+                {
+                        "label": "2. You refuse",
+                        "result": [
+                                {"text": "DREAMER: Not like this, you still love him."},
+                                {"text": "NASTENKA: Perhaps you're right."}
+                        ],
+                        "traits": {"honest": 1},
+                        "next": "night4_letter_check"
+                }
+        ],
+
+        "night4_future": [
+                {"text": "NASTENKA: Yes, hire a room from us. We have a top floor, and it's empty."},
+                {"text": "DREAMER: Tomorrow, Nastenka, tomorrow. I am poor, but that doesn't matter."},
+                {"text": "NASTENKA: And do you know, I will perhaps give lessons. I will learn myself and then give lessons to others."},
+                {"text": "What do you do?"}
+        ],
+
+        "night4_future_choices": [
+                {
+                        "label": "1. Build on the dreams",
+                        "result": [
+                                {"text": "DREAMER: And we will go to watch The Barber of Seville, for they are soon going to show it again."}
+                        ],
+                        "traits": {"masks": 1},
+                        "next": "night4_letter_check"
+                },
+                {
+                        "label": "2. \"Do you mean it?\"",
+                        "result": [
+                                {"text": "DREAMER: Do you mean it?"},
+                                {"text": "NASTENKA: That's enough, that's enough. But where do you live? I've forgotten."},
+                                {"text": "DREAMER: Over that way, near X bridge, Barannikov's Buildings."},
+                                {"text": "NASTENKA: It's that big house?"},
+                                {"text": "DREAMER: Yes, that big house."}
+                        ],
+                        "traits": {"honest": 1},
+                        "next": "night4_letter_check"
+                },
+                {
+                        "label": "3. ...",
+                        "result": [
+                                {"text": "You walk on in a sort of delirium, as though you did not know what is happening to you."}
+                        ],
+                        "traits": {},
+                        "next": "night4_letter_check"
+                }
+        ],
+        
+        "night4_letter_check": [
+        ],
+        "night4_letter_check_switch": [
+                {"all": [{"check": "kept_letter", "is": ">=", "with": 1}], "next": "night4_letter"},
+                {"next": "night4_lodger"}
+        ],
+
+        "night4_letter": [
+                {"text": "You feel the letter in your pocket. She gave it to you while still carrying the warmth of her own hand, and now it is merely a cold piece of paper."},
+                {"text": "What do you do?"}
+        ],
+
+        "night4_letter_choices": [
+                {
+                        "label": "1. Drop the letter into the canal",
+                        "result": [
+                                {"text": "You take it out slowly. She is looking the other way and doesn't see you drop it. It lands on the surface of the water, and after a few seconds it sinks."}
+                        ],
+                        "traits": {"masks": 1, "dropped_letter": 1},
+                        "next": "night4_lodger"
+                },
+                {
+                        "label": "2. Give her the letter",
+                        "result": [
+                                {"text": "You take the letter out of your coat and hand it to her."},
+                                {"text": "DREAMER: This is yours. I never delivered it."},
+                                {"text": "She looks at the envelope in your hand, disappointed. Then she takes it."},
+                                {"text": "NASTENKA: You kept it. All this time."}
+                        ],
+                        "traits": {"honest": 1, "close": 1, "gave_letter": 1},
+                        "next": "night4_lodger"
+                }
+        ],
+        
+        "night4_lodger": [
+                {"text": "A man is walking toward you."},
+                {"text": "YOUNG MAN: Nastenka, Nastenka! It's you!"},
+                {"text": "What do you do when she runs to him?"}
+        ],
+        
+        "night4_lodger_choices": [
+                {
+                        "label": "1. Call after her",
+                        "result": [
+                                {"text": "DREAMER: Nastenka!"}
+                        ],
+                        "traits": {},
+                        "next": "night4_goodbye"
+                },
+                {
+                        "label": "2. Stay where you are",
+                        "result": [
+                                {"text": "You keep standing where you are."}
+                        ],
+                        "traits": {},
+                        "next": "night4_goodbye"
+                },
+                {
+                        "label": "3. Smile and wave",
+                        "result": [
+                                {"text": "You smile and wave at them."}
+                        ],
+                        "traits": {},
+                        "next": "night4_goodbye"
+                }
+        ],
+        
+        "night4_goodbye": [
+        ],
+        "night4_goodbye_switch": [
+                {"all": [{"check": "dropped_letter", "is": ">=", "with": 1}], "next": "night4_dropped"},
+                {"all": [{"check": "gave_letter", "is": ">=", "with": 1}], "next": "night4_given"},
+                {"next": "night4_plain"}
+        ],
+
+        "night4_dropped": [
+                {"text": "She runs to him. At the corner she looks back at you, and her whole face is open. She looks at you like you are the best person she knows."}
+        ],
+        "night4_dropped_next": "night4_kiss_check",
+
+        "night4_given": [
+                {"text": "She runs to him, and she is lighter than you have ever seen her. At the corner she looks back at you, and her face is a little ashamed."}
+        ],
+        "night4_given_next": "night4_kiss_check",
+        
+        "night4_plain": [
+                {"text": "She runs to him."}
+        ],
+        "night4_plain_next": "night4_kiss_check",
+
+        "night4_kiss_check": [
+        ],
+        "night4_kiss_check_switch": [
+                {"all": [{"check": "close", "is": ">=", "with": 3}], "next": "night4_kiss"},
+                {"next": "night4_nokiss"}
+        ],
+        
+        "night4_kiss": [
+                {"text": "She comes back to you. She throws her arms around you and gives you a kiss on the chin."},
+                {"text": "At last the two vanish from your sight."}
+        ],
+         "night4_kiss_next": "morning",
+        
+        "night4_nokiss": [
+                {"text": "At last she turns and the two vanish from your sight."}
+        ],
+        "night4_nokiss_next": "morning",
+
+        "morning": [
+                {"text": "Your night ends with the morning. It is a rainy day."},
+                {"text": "There is a letter on the floor. Someone has pushed it under the door, and you recognize the handwriting."},
+                {"text": "What do you do?"}
+        ],
+        "morning_choices": [
+                {
+                        "label": "1. Open the letter",
+                        "result": [
+                                {"text": "You open it and read it right away."}
+                        ],
+                        "traits": {},
+                        "next": "morning_letter"
+                },
+                {
+                        "label": "2. Don't open the letter",
+                        "result": [
+                                {"text": "Outside, the rain washes the last warmth of the white nights off the sky."},
+                                {"text": "You turn your back to the window and set the envelope down. Daylight only ruins what looked beautiful in the dark."}
+                        ],
+                        "traits": {"unopened": 1},
+                        "next": "morning_room_unopened"
+                } 
+        ],
+
+        "morning_letter": [
+                {"text": "Oh, forgive me, forgive me! I beg you on my knees to forgive me! I deceived you and myself. It was a dream, a mirage.... Next week I am to be married to him.", "style": "letter"}
+        ],
+        "morning_letter_next": "morning_a",
+
+        "morning_a": [
+        ],
+        "morning_a_switch": [
+                {"all": [{"check": "honest", "is": ">", "with": "masks"}], "next": "morning_a_honest"},
+                {"next": "morning_a_not"}
+        ],
+
+        "morning_a_honest": [
+                {"text": "You were the only one who told me the truth.", "style": "letter"}
+        ],
+        "morning_a_honest_next": "morning_b",
+
+        "morning_a_not": [
+                {"text": "I thought I knew you. Now I am not sure that I did.", "style": "letter"}
+        ],
+        "morning_a_not_next": "morning_b",
+
+        "morning_b": [
+        ],
+        "morning_b_switch": [
+                {"all": [{"check": "gave_letter", "is": ">=", "with": 1}], "next": "morning_b_gave"},
+                {"next": "morning_b_thanks"}
+        ],
+
+        "morning_b_gave": [
+                {"text": "You told me the truth about the letter. I won't forget that.", "style": "letter"}
+        ],
+        "morning_b_gave_next": "morning_room",
+
+        "morning_b_thanks": [
+                {"text": "Thank you for taking my letter. I know what it cost you.", "style": "letter"}
+        ],
+        "morning_b_thanks_next": "morning_room",
+
+        "morning_room": [
+                {"text": "You read the letter over and over again. At last it falls from your hands."},
+                {"text": "The walls and the floor look discoloured. The spiders' webs are thicker than ever, and the room has grown old."},
+                {"text": "You look out of the window. You see the sun break through the clouds for a moment, then a veil of rain hides it again."},
+                {"text": "You see yourself fifteen years from now. The same room. Just as alone."}
+        ],
+
+        "morning_room_next": "ending_check",
+        
+        "morning_room_unopened": [
+                {"text": "You look at the room. The walls and the floor look discoloured. The spiders' webs are thicker than ever. The room has grown old."},
+                {"text": "You see yourself fifteen years from now. The same room. The letter on the table, that is still sealed."}
+        ],
+        "morning_room_unopened_next": "ending5",
+
+        "ending5": [
+                {"text": "Years later, the envelope still sits on your desk, yellowed and gathering dust beside the cobwebs."},
+                {"text": "You never learned what she wrote. You never had to. Four white nights were enough for a whole lifetime."}
+        ],
+
+        "ending_check": [
+        ],
+        "ending_check_switch": [
+                {"all": [{"check": "honest", "is": ">", "with": "masks"}, {"check": "close", "is": ">=", "with": 3}], "next": "ending3"},
+                {"all": [{"check": "honest", "is": ">", "with": "masks"}], "next": "ending4"},
+                {"all": [{"check": "masks", "is": ">=", "with": 4}], "next": "ending1"},
+                {"next": "ending2"}
+        ],
+        
+        "ending1": [
+                {"text": "ENDING 1: Light and shadow"},
+                {"text": "She asked you to forgive her. You read the letter twice, wondering which stranger she was writing to."}
+        ],
+
+        "ending4": [
+                {"text": "ENDING 4: Still a dreamer"},
+                {"text": "Your chest aches, sharp and real, yet there is not a trace of bitterness in you."},
+                {"text": "DREAMER: Bear you a grudge, Nastenka? Oh never, never! May your sky be clear, and may your sweet smile be bright and untroubled."}
+        ],
+
+        "ending3": [
+                {"text": "ENDING 3: A moment of bliss"},
+                {"text": "DREAMER: My God, a whole moment of happiness! Is that too little for the whole of a man's life?"}
+        ],
+
+        "ending2": [
+                {"text": "ENDING 2: Two steps away"},
+                {"text": "By noon, the rain has stopped."},
+                {"text": "You put on your coat, walk past the canal and go on exactly as you did before."}      
+        ]
+}
